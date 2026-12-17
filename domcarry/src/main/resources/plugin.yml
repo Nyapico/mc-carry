@@ -1,0 +1,24 @@
+name: DomCarry
+version: '0.1.2'
+main: net.domcraft.domcarry.DomCarry
+api-version: '1.21'
+author: Nyapico_
+depend: [LuckPerms]
+softdepend: [GSit, packetevents]
+
+commands:
+  dakko:
+    description: 指定されたプレイヤーを抱っこします
+    usage: /dakko allow <名前> | deny <名前> | list | drop
+    permission: domcarry.use
+
+permissions:
+  domcarry.use:
+    description: プレイヤーを抱っこする権限
+    default: true
+  domcarry.carriable:
+    description: 抱っこされることを許可されたプレイヤー
+    default: false
+  domcarry.admin:
+    description: 抱っこされるプレイヤーの指定を管理する権限
+    default: op
